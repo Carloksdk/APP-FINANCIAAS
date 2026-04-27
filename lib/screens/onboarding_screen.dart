@@ -103,7 +103,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   keyboardType: TextInputType.number,
                   decoration: const InputDecoration(
                     labelText: 'Renda mensal',
-                    prefixText: 'R$ ',
+                    prefixText: r'R$ ',
                   ),
                   validator: (value) {
                     final parsed =

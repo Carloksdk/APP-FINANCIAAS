@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/app_user.dart';
 import '../services/auth_service.dart';
+import '../services/finance_service.dart';
 import '../services/firestore_service.dart';
 import 'auth_screen.dart';
 import 'home_screen.dart';
@@ -14,6 +15,7 @@ class AuthGate extends StatelessWidget {
   Widget build(BuildContext context) {
     final authService = AuthService();
     final firestoreService = FirestoreService();
+    final financeService = FinanceService();
 
     return StreamBuilder<dynamic>(
       stream: authService.authStateChanges(),
@@ -40,7 +42,11 @@ class AuthGate extends StatelessWidget {
                 firestoreService: firestoreService,
               );
             }
-            return HomeScreen(firebaseUser: firebaseUser);
+            return HomeScreen(
+              firebaseUser: firebaseUser,
+              firestoreService: firestoreService,
+              financeService: financeService,
+            );
           },
         );
       },

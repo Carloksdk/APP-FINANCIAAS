@@ -113,11 +113,11 @@ class _HeroCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: projection.isCritical ? Colors.red.shade600 : Colors.green.shade600,
         borderRadius: BorderRadius.circular(28),
-        boxShadow: [
+        boxShadow: const [
           BoxShadow(
             blurRadius: 22,
             color: Colors.black12,
-            offset: const Offset(0, 12),
+            offset: Offset(0, 12),
           ),
         ],
       ),

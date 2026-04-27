@@ -85,7 +85,7 @@ class _GoalsScreenState extends State<GoalsScreen> {
             keyboardType: TextInputType.number,
             decoration: const InputDecoration(
               labelText: 'Valor a economizar no ciclo',
-              prefixText: 'R$ ',
+              prefixText: r'R$ ',
             ),
           ),
           const SizedBox(height: 20),

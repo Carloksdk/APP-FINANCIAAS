@@ -94,7 +94,7 @@ class _TransactionFormScreenState extends State<TransactionFormScreen> {
                   keyboardType: const TextInputType.numberWithOptions(decimal: true),
                   decoration: const InputDecoration(
                     labelText: 'Valor',
-                    prefixText: 'R$ ',
+                    prefixText: r'R$ ',
                   ),
                   validator: (value) {
                     final parsed = double.tryParse((value ?? '').replaceAll(',', '.'));
@@ -106,7 +106,7 @@ class _TransactionFormScreenState extends State<TransactionFormScreen> {
                 ),
                 const SizedBox(height: 16),
                 DropdownButtonFormField<String>(
-                  value: _categoria,
+                  initialValue: _categoria,
                   decoration: const InputDecoration(labelText: 'Categoria'),
                   items: defaultCategories
                       .map(
